@@ -1,0 +1,27 @@
+# Dependencies
+/gh-models-helper/node_modules/
+
+# Build output
+/gh-models-helper/dist/
+
+# Environment variables
+/gh-models-helper/.env
+
+# IDE files
+/gh-models-helper/.vscode/
+/gh-models-helper/.idea/
+
+# Logs
+/gh-models-helper/*.log
+/gh-models-helper/npm-debug.log*
+
+# Python-generated files
+/mcp-server-weather/__pycache__/
+/mcp-server-weather/*.py[oc]
+/mcp-server-weather/build/
+/mcp-server-weather/dist/
+/mcp-server-weather/wheels/
+/mcp-server-weather/*.egg-info
+
+# Virtual environments
+/mcp-server-weather/.venv
